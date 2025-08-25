@@ -147,16 +147,16 @@ python bot.py
 ## 🎨 أمثلة على التصاميم
 
 ### 🔥 **القالب العصري**
-![Modern Template](https://via.placeholder.com/400x300/1e1e1e/ffffff?text=Modern+Design)
+![Modern Template](templates/modern_bg.jpg)
 
 ### 🎭 **القالب الكلاسيكي**  
-![Vintage Template](https://via.placeholder.com/400x300/654321/ffd700?text=Vintage+Style)
+![Vintage Template](templates/vintage_bg.jpg)
 
 ### ⚡ **قالب النيون**
-![Neon Template](https://via.placeholder.com/400x300/141428/00ffff?text=Neon+Effect)
+![Neon Template](templates/neon_bg.jpg)
 
 ### 👑 **القالب الأنيق**
-![Elegant Template](https://via.placeholder.com/400x300/192335/ffffff?text=Elegant+Design)
+![Elegant Template](templates/elegant_bg.jpg)
 
 ---
 
